@@ -14,3 +14,19 @@ leetcode_solutions/
     ├── 0001-two-sum.py   # Solution code (extension varies by language)
     └── README.md         # Problem description and constraints
     
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
+## Matrix
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
+<!---LeetCode Topics End-->
