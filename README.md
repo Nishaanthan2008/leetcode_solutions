@@ -20,6 +20,7 @@ leetcode_solutions/
 ## Array
 |  |
 | ------- |
+| [0905-sort-array-by-parity](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0905-sort-array-by-parity) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Graph Theory
 |  |
@@ -45,5 +46,10 @@ leetcode_solutions/
 ## Two Pointers
 |  |
 | ------- |
+| [0905-sort-array-by-parity](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0905-sort-array-by-parity) |
 | [1768-merge-strings-alternately](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1768-merge-strings-alternately) |
+## Sorting
+|  |
+| ------- |
+| [0905-sort-array-by-parity](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0905-sort-array-by-parity) |
 <!---LeetCode Topics End-->
