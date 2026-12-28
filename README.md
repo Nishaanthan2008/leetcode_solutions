@@ -20,6 +20,7 @@ leetcode_solutions/
 ## Array
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0905-sort-array-by-parity](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0905-sort-array-by-parity) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Graph Theory
@@ -34,6 +35,7 @@ leetcode_solutions/
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0496-next-greater-element-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
 | ------- |
@@ -63,4 +65,12 @@ leetcode_solutions/
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3894-traffic-signal-color) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
