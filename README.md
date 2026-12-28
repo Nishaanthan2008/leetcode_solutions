@@ -62,6 +62,7 @@ leetcode_solutions/
 |  |
 | ------- |
 | [1925-count-square-sum-triples](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1925-count-square-sum-triples) |
+| [2544-alternating-digit-sum](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2544-alternating-digit-sum) |
 | [3894-traffic-signal-color](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
