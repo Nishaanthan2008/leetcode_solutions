@@ -61,6 +61,7 @@ leetcode_solutions/
 ## Math
 |  |
 | ------- |
+| [1925-count-square-sum-triples](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1925-count-square-sum-triples) |
 | [3894-traffic-signal-color](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -74,4 +75,8 @@ leetcode_solutions/
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0496-next-greater-element-i) |
+## Enumeration
+|  |
+| ------- |
+| [1925-count-square-sum-triples](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1925-count-square-sum-triples) |
 <!---LeetCode Topics End-->
