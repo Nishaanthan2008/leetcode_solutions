@@ -22,6 +22,7 @@ leetcode_solutions/
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0905-sort-array-by-parity](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0905-sort-array-by-parity) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Graph Theory
 |  |
@@ -36,6 +37,7 @@ leetcode_solutions/
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0496-next-greater-element-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0496-next-greater-element-i) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## String
 |  |
 | ------- |
@@ -80,4 +82,8 @@ leetcode_solutions/
 |  |
 | ------- |
 | [1925-count-square-sum-triples](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1925-count-square-sum-triples) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 <!---LeetCode Topics End-->
