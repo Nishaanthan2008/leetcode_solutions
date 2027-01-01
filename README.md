@@ -93,4 +93,12 @@ leetcode_solutions/
 |  |
 | ------- |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2085-count-common-words-with-one-occurrence) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
