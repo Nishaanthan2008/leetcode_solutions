@@ -22,6 +22,7 @@ leetcode_solutions/
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0905-sort-array-by-parity](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0905-sort-array-by-parity) |
+| [1389-create-target-array-in-the-given-order](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1389-create-target-array-in-the-given-order) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -78,6 +79,7 @@ leetcode_solutions/
 ## Simulation
 |  |
 | ------- |
+| [1389-create-target-array-in-the-given-order](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1389-create-target-array-in-the-given-order) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3894-traffic-signal-color](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
