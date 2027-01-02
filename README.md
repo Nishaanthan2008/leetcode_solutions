@@ -25,6 +25,7 @@ leetcode_solutions/
 | [1389-create-target-array-in-the-given-order](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1773-count-items-matching-a-rule](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1773-count-items-matching-a-rule) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -44,6 +45,7 @@ leetcode_solutions/
 | [0496-next-greater-element-i](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Nishaanthan2008/leetcode_solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## String
